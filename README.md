@@ -6,7 +6,6 @@
 
 ### A from-scratch Modbus master / monitor written in Rust, inspired by the feature surface of *Modbus Poll* (Witte Software) but with a far stronger…
 
-[![ci](https://github.com/kostyk348/mbrs/actions/workflows/build.yml/badge.svg)](https://github.com/kostyk348/mbrs/actions/workflows/build.yml)
 [![release](https://img.shields.io/github/v/release/kostyk348/mbrs?sort=semver)](https://github.com/kostyk348/mbrs/releases)
 [![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/mbrs?branch=main)](https://github.com/kostyk348/mbrs/commits/main)
